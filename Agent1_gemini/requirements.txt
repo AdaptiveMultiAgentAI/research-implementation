@@ -1,0 +1,13 @@
+faker==24.11.0
+pandas==2.2.2
+numpy==1.26.4
+openpyxl==3.1.5
+scipy==1.13.1
+colorama==0.4.6
+reportlab==4.2.2
+
+# Gemini LLM engine — replaces the old static domain templates.
+# Free tier (no credit card): https://aistudio.google.com/apikey
+# See SETUP.md for the one-time setup steps.
+google-genai>=0.3.0
+python-dotenv>=1.0.0

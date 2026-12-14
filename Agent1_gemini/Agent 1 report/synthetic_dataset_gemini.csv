@@ -1,0 +1,301 @@
+﻿lead_id,student_name,email,phone,age,qualification,course_interested,enquiry_source,expected_budget_inr,lead_score,is_contacted,converted_to_enrollment
+LEAD-00001,Anay Shanker,navyavig@example.com,1251778528,23,High School,Cyber Security,Education Fair,27235.31,97,True,True
+LEAD-00002,Nirvaan Choudhury,viswanathanabram@example.net,9226801824,18,Undergraduate,Cyber Security,Education Fair,48940.12,26,True,False
+LEAD-00003,Sara Behl,anaya77@example.com,+912535841438,25,Undergraduate,Full Stack Web Dev,Education Fair,56504.0,47,True,False
+LEAD-00004,Kiara Kakar,baijudate@example.com,02498182992,26,High School,UI/UX Design,Education Fair,42941.13,89,True,True
+LEAD-00005,Aniruddh Batra,tarachirag@example.com,+919959001094,17,Undergraduate,UI/UX Design,Google Search,23248.57,64,True,False
+LEAD-00006,Mehul Krishnan,kbansal@example.net,3969078447,17,Undergraduate,Full Stack Web Dev,Google Search,65491.59,66,True,False
+LEAD-00007,Jhanvi Chaudhary,borraindrajit@example.net,+916471027677,23,High School,Data Science,Meta Ads,25949.64,57,True,False
+LEAD-00008,Madhup Kapur,dharmajan31@example.net,+915925556258,21,Working Professional,Data Science,LinkedIn,94868.03,62,False,False
+LEAD-00009,Zoya Virk,mraman@example.net,1537147321,22,Working Professional,UI/UX Design,Google Search,73808.52,71,True,False
+LEAD-00010,Tara Swaminathan,urvilal@example.com,+914696325953,19,Undergraduate,Full Stack Web Dev,Organic Website,26794.88,39,True,False
+LEAD-00011,Rasha Kakar,tkant@example.net,+917877470168,26,High School,Cyber Security,LinkedIn,34390.93,73,False,False
+LEAD-00012,Ranbir Brahmbhatt,kdua@example.net,03395004797,25,Undergraduate,Full Stack Web Dev,Meta Ads,50509.42,28,True,False
+LEAD-00013,Tarini Ganguly,ramaswamyseher@example.org,08016245650,22,Postgraduate,Cyber Security,Google Search,75437.45,62,True,False
+LEAD-00014,Divij Gupta,mishticherian@example.com,00983584168,27,Undergraduate,Full Stack Web Dev,Google Search,45277.56,59,True,False
+LEAD-00015,Taimur Vaidya,brarnakul@example.org,08499121655,24,Postgraduate,UI/UX Design,Google Search,107711.57,43,True,False
+LEAD-00016,Lavanya Deo,braraarav@example.com,5239868000,19,Undergraduate,Data Science,Organic Website,65363.78,55,True,False
+LEAD-00017,Samiha Karpe,msankaran@example.com,+915787298259,23,Undergraduate,Digital Marketing,LinkedIn,43331.65,43,True,True
+LEAD-00018,Uthkarsh Baral,arhaan34@example.net,02694958887,18,High School,Cloud Computing,Referral,51731.01,34,False,False
+LEAD-00019,Mishti Ranganathan,rati71@example.net,9470551694,26,Undergraduate,Cyber Security,Google Search,97703.06,48,True,False
+LEAD-00020,Kashvi Char,preraksubramaniam@example.net,0974993097,22,High School,Cloud Computing,Meta Ads,75290.31,33,True,False
+LEAD-00021,Azad Sahota,aarnabhandari@example.net,+918962309130,21,Undergraduate,Data Science,Meta Ads,30275.43,61,True,False
+LEAD-00022,Trisha Dhillon,neelofarborde@example.com,05626368970,19,Postgraduate,Full Stack Web Dev,Referral,39060.01,32,True,False
+LEAD-00023,Mehul Verma,devanshbalan@example.org,2838578652,27,High School,Data Science,Referral,66398.34,69,False,False
+LEAD-00024,Vaibhav Dewan,kimaya94@example.com,08585497334,21,Undergraduate,Data Science,Google Search,29182.92,31,True,False
+LEAD-00025,Myra Tiwari,kaurprisha@example.com,4344375758,20,High School,UI/UX Design,Education Fair,20094.84,44,True,False
+LEAD-00026,Ishaan Goyal,gdeshpande@example.net,4419866524,21,Undergraduate,UI/UX Design,Google Search,37649.08,43,True,False
+LEAD-00027,Lakshay Sampath,fkanda@example.net,+914157473384,24,High School,UI/UX Design,Organic Website,43315.21,82,True,False
+LEAD-00028,Rati Sanghvi,waliaadah@example.net,4219933083,23,Working Professional,Cloud Computing,Google Search,70173.14,62,True,False
+LEAD-00029,Mahika Ravi,lavanya40@example.org,3016571208,24,High School,UI/UX Design,Google Search,30031.4,51,False,False
+LEAD-00030,Hazel Sethi,paritoor@example.net,+916773454019,24,Working Professional,Cloud Computing,Organic Website,56434.04,65,True,False
+LEAD-00031,Ishaan Kashyap,singhalpari@example.com,+918026206724,31,Postgraduate,Data Science,Google Search,47741.39,13,False,False
+LEAD-00032,Purab Reddy,singhtanya@example.org,+910499154788,20,Undergraduate,Data Science,Meta Ads,33619.32,54,True,False
+LEAD-00033,Piya Gaba,plad@example.com,02874315274,20,Postgraduate,Digital Marketing,Meta Ads,144021.79,95,False,False
+LEAD-00034,Manikya Tara,jivin96@example.net,2054932966,19,Postgraduate,Cloud Computing,Google Search,66024.39,58,False,False
+LEAD-00035,Zara Dugar,ebath@example.com,5161227530,24,Working Professional,Data Science,Referral,101376.42,56,False,False
+LEAD-00036,Priyansh Bali,uganesan@example.net,06374549904,27,High School,Digital Marketing,Organic Website,31317.04,66,True,False
+LEAD-00037,Jiya Vora,varugheseishaan@example.com,5301742684,22,Undergraduate,UI/UX Design,Organic Website,42536.3,73,True,False
+LEAD-00038,Lakshit Sagar,fsaran@example.com,1459332727,19,High School,Data Science,Meta Ads,23676.5,15,True,False
+LEAD-00039,Vivaan Wagle,wtalwar@example.net,9568783391,19,Undergraduate,Full Stack Web Dev,Meta Ads,15689.39,21,True,False
+LEAD-00040,Hridaan Deo,karandhruv@example.com,7851910883,25,High School,Cloud Computing,Google Search,20117.99,59,True,False
+LEAD-00041,Nishith Sharma,samarth16@example.net,8225871397,25,Undergraduate,UI/UX Design,Google Search,26123.05,41,False,True
+LEAD-00042,Siya Master,sahahrishita@example.com,+918707286790,24,Undergraduate,Data Science,Google Search,16256.84,81,False,False
+LEAD-00043,Keya Iyengar,mbala@example.net,7406403910,19,Undergraduate,Cloud Computing,Education Fair,26535.32,49,True,False
+LEAD-00044,Madhup Biswas,misha77@example.org,05180170462,23,Undergraduate,Full Stack Web Dev,Organic Website,79465.99,16,True,False
+LEAD-00045,Divij Shroff,priyanshmaharaj@example.org,+916567661825,22,Postgraduate,Cloud Computing,Referral,61921.04,30,False,False
+LEAD-00046,Faiyaz Bose,advika71@example.org,+912868230047,23,Postgraduate,Full Stack Web Dev,Meta Ads,97798.56,1,False,False
+LEAD-00047,Vritika Sangha,rheabuch@example.com,8686337524,25,Undergraduate,Digital Marketing,Meta Ads,53179.42,50,True,False
+LEAD-00048,Kimaya Balay,majumdaryuvraj@example.org,+911069033119,23,Undergraduate,Full Stack Web Dev,Meta Ads,63937.01,51,True,False
+LEAD-00049,Vaibhav Raju,farhankashyap@example.org,+917903067383,25,Working Professional,Full Stack Web Dev,Meta Ads,48046.41,47,False,False
+LEAD-00050,Eva Dass,charvisehgal@example.com,+912843959953,22,High School,Cloud Computing,Meta Ads,41886.93,77,True,False
+LEAD-00051,Pihu Sen,zeeshan77@example.org,02836440892,23,High School,Data Science,Google Search,48639.34,79,True,True
+LEAD-00052,Pihu Wali,jmajumdar@example.com,6870568566,25,High School,Data Science,Google Search,32704.35,52,False,False
+LEAD-00053,Tiya Rege,kismatkumar@example.net,+914628733427,17,Undergraduate,Full Stack Web Dev,Education Fair,56758.45,12,False,False
+LEAD-00054,Faiyaz Din,darshitdevi@example.com,+918668826343,21,Undergraduate,UI/UX Design,Meta Ads,57932.34,67,False,False
+LEAD-00055,Indranil Karan,vedika84@example.org,01751830469,20,Postgraduate,Cloud Computing,Education Fair,51003.69,66,False,False
+LEAD-00056,Saira Vora,samaira49@example.net,0139837354,19,Undergraduate,Cyber Security,Google Search,34151.02,61,True,False
+LEAD-00057,Damini Singh,jverma@example.com,+913317393638,21,High School,Full Stack Web Dev,LinkedIn,22431.74,75,True,True
+LEAD-00058,Dishani Bera,vgera@example.net,04678544587,28,Postgraduate,Full Stack Web Dev,Google Search,62363.97,32,True,False
+LEAD-00059,Navya Kulkarni,ukari@example.org,01753556093,19,Postgraduate,Data Science,Google Search,71937.95,95,True,True
+LEAD-00060,Indrans Grover,kairahanda@example.org,2048996423,26,High School,Digital Marketing,Google Search,24456.46,36,True,False
+LEAD-00061,Hrishita Sood,ubains@example.net,03693785477,17,Undergraduate,Cyber Security,Google Search,48866.7,70,True,False
+LEAD-00062,Kismat Edwin,zsastry@example.com,02522872808,21,High School,UI/UX Design,Education Fair,44321.69,21,True,False
+LEAD-00063,Advik Bhalla,ysaini@example.net,+911006231203,23,High School,Digital Marketing,Meta Ads,47322.17,36,True,False
+LEAD-00064,Zara Dube,bhaminibadami@example.org,7509977008,24,High School,Full Stack Web Dev,LinkedIn,67063.64,85,True,False
+LEAD-00065,Bhavin Dara,divyansh71@example.net,6008484086,25,Working Professional,Cyber Security,Meta Ads,119651.47,50,True,False
+LEAD-00066,Dharmajan Setty,uamble@example.org,+911182339845,25,Undergraduate,Full Stack Web Dev,Meta Ads,29685.52,72,True,False
+LEAD-00067,Darshit Sidhu,pvirk@example.org,06156793341,21,Undergraduate,Data Science,Meta Ads,89331.52,60,True,False
+LEAD-00068,Gokul Sahni,keervardaniya@example.com,0166687002,20,Undergraduate,Full Stack Web Dev,Google Search,39739.36,53,False,False
+LEAD-00069,Ira Butala,misha61@example.com,+917659180339,25,Undergraduate,Data Science,Education Fair,69184.32,82,True,True
+LEAD-00070,Eva Viswanathan,odutt@example.net,04014890250,21,Working Professional,Data Science,Organic Website,76383.4,50,True,True
+LEAD-00071,Lakshit Madan,iviswanathan@example.org,+919261429396,17,Postgraduate,Data Science,Referral,52582.61,19,False,False
+LEAD-00072,Riya Dugal,dalalmohanlal@example.net,8562185016,17,Undergraduate,Full Stack Web Dev,Meta Ads,21278.11,39,True,False
+LEAD-00073,Oorja Sachar,manikya16@example.org,+911599965047,18,Undergraduate,Digital Marketing,Google Search,44869.07,66,True,False
+LEAD-00074,Advika Yogi,kapadiaivan@example.net,03586629619,24,Working Professional,Full Stack Web Dev,Education Fair,42300.6,63,True,False
+LEAD-00075,Fateh Dasgupta,aniruddh05@example.org,03114262655,23,Undergraduate,Full Stack Web Dev,Meta Ads,72366.77,24,True,False
+LEAD-00076,Chirag Gara,taimur56@example.org,+911047541212,25,Working Professional,Cyber Security,Google Search,132522.65,41,True,False
+LEAD-00077,Khushi Malhotra,evajha@example.net,07888610158,20,High School,UI/UX Design,Meta Ads,26445.09,43,True,False
+LEAD-00078,Khushi Choudhary,jayanchahal@example.org,+919956046618,23,Postgraduate,Digital Marketing,Referral,69267.05,48,True,True
+LEAD-00079,Devansh Sathe,rrao@example.org,+919826224447,25,Undergraduate,Full Stack Web Dev,LinkedIn,36671.65,27,True,False
+LEAD-00080,Manikya Bandi,jmanne@example.org,+911264647154,21,High School,Cloud Computing,Referral,28129.39,42,True,False
+LEAD-00081,Shalv Banik,qray@example.com,+917993712406,24,Undergraduate,Data Science,Referral,61793.04,40,True,True
+LEAD-00082,Ranbir Sami,nitya07@example.com,09657569245,19,Undergraduate,Full Stack Web Dev,Google Search,46774.43,70,False,True
+LEAD-00083,Lakshit Madan,devanshkant@example.com,3752654793,21,High School,Cyber Security,Education Fair,71010.91,71,True,False
+LEAD-00084,Samaira Wadhwa,navya64@example.com,06465193982,20,Undergraduate,Digital Marketing,Meta Ads,37767.87,52,True,False
+LEAD-00085,Nirvaan Srinivasan,kiaan67@example.org,8073741672,17,Postgraduate,UI/UX Design,LinkedIn,88863.77,47,True,False
+LEAD-00086,Zara Jani,vaibhavmangal@example.com,4342661797,24,High School,Digital Marketing,Google Search,40463.78,58,True,False
+LEAD-00087,Divit Bava,rati40@example.net,6886805891,20,Undergraduate,UI/UX Design,Education Fair,61922.95,39,True,False
+LEAD-00088,Sumer Kakar,adevan@example.net,+913529096561,22,Undergraduate,Full Stack Web Dev,Google Search,35554.36,32,False,False
+LEAD-00089,Anahita Venkatesh,ramanshanaya@example.com,+911438889937,24,High School,Data Science,Google Search,32771.77,36,False,False
+LEAD-00090,Pari Sachdeva,urvi39@example.com,06798250714,24,Working Professional,Full Stack Web Dev,Meta Ads,68637.22,42,True,True
+LEAD-00091,Biju Jaggi,myrachandran@example.net,01125457387,25,Postgraduate,Data Science,Google Search,41221.1,32,True,False
+LEAD-00092,Yasmin Venkataraman,parinaaz21@example.net,07177514010,22,High School,Cloud Computing,Google Search,47634.2,58,False,False
+LEAD-00093,Nishith Char,dubeyvedika@example.com,01238282586,20,Working Professional,Full Stack Web Dev,LinkedIn,93150.32,70,True,False
+LEAD-00094,Heer Kapur,manntejas@example.net,03622660937,22,Postgraduate,Digital Marketing,Meta Ads,74512.89,23,True,False
+LEAD-00095,Aarna Chand,divijdivan@example.com,6603341918,17,High School,UI/UX Design,Education Fair,65660.48,56,True,False
+LEAD-00096,Anahi Dash,mchahal@example.org,+915537147859,17,Postgraduate,UI/UX Design,Meta Ads,104639.82,51,True,False
+LEAD-00097,Ahana  Swamy,eva84@example.org,09691557924,17,High School,Full Stack Web Dev,Referral,34672.75,62,True,False
+LEAD-00098,Badal Sachdev,anya45@example.org,9125134125,18,Working Professional,Full Stack Web Dev,Meta Ads,87024.38,55,True,False
+LEAD-00099,Divij Shetty,jbarad@example.org,2866929662,24,Undergraduate,Cyber Security,LinkedIn,36540.21,26,False,False
+LEAD-00100,Ivan Jani,zvaidya@example.net,08282742257,18,Undergraduate,UI/UX Design,LinkedIn,45961.85,30,True,False
+LEAD-00101,Anya Chhabra,divij60@example.com,0507236887,20,High School,Cloud Computing,Meta Ads,28648.68,56,True,False
+LEAD-00102,Biju Butala,karantushar@example.net,07677219034,27,Postgraduate,Cyber Security,Education Fair,113279.96,76,True,False
+LEAD-00103,Aarav Hayer,keya65@example.org,+914384279788,21,High School,UI/UX Design,Meta Ads,43842.1,11,True,False
+LEAD-00104,Vardaniya Srinivasan,anayaarora@example.net,+919148580783,25,High School,Data Science,Google Search,32411.39,62,True,False
+LEAD-00105,Reyansh Kakar,manjari31@example.net,01340745171,18,High School,Digital Marketing,LinkedIn,58891.7,79,True,True
+LEAD-00106,Indrans Chandran,tsarma@example.net,+913959629233,21,Postgraduate,Data Science,Organic Website,22267.51,52,True,False
+LEAD-00107,Madhav Balakrishnan,ibhardwaj@example.org,+919584982544,18,High School,UI/UX Design,Google Search,17498.88,66,True,True
+LEAD-00108,Siya Dugar,doshibhamini@example.org,4812604223,21,Working Professional,Cyber Security,Meta Ads,102386.26,41,True,False
+LEAD-00109,Badal Master,dalalheer@example.org,+915367294667,25,Undergraduate,Digital Marketing,Organic Website,46982.45,53,True,False
+LEAD-00110,Damini Varkey,xkaran@example.net,+911684577590,17,High School,Full Stack Web Dev,Referral,44374.6,23,True,False
+LEAD-00111,Bhavin Kumar,vraj@example.net,1751863637,24,High School,Data Science,Education Fair,20594.48,8,True,False
+LEAD-00112,Kabir Banerjee,zeeshansagar@example.org,05458929750,23,High School,Cyber Security,Meta Ads,37223.92,74,False,True
+LEAD-00113,Pari Venkataraman,arandhawa@example.com,+911701277063,20,Undergraduate,Data Science,LinkedIn,100382.63,35,False,False
+LEAD-00114,Yuvaan Bhasin,santtushar@example.org,2424154152,17,Postgraduate,Data Science,Meta Ads,82713.82,46,True,False
+LEAD-00115,Kavya Rajan,pkapadia@example.com,+916436110371,22,High School,Data Science,Education Fair,39429.74,27,True,True
+LEAD-00116,Miraya Baria,sankartushar@example.net,+919387005162,20,Postgraduate,Data Science,Meta Ads,51164.26,27,True,False
+LEAD-00117,Nirvi Manne,biju64@example.org,01361115542,23,High School,Full Stack Web Dev,Referral,33523.17,52,True,False
+LEAD-00118,Pranay Chaudry,valaamani@example.org,02218909275,22,Postgraduate,Digital Marketing,Meta Ads,29207.57,40,True,False
+LEAD-00119,Nakul Deo,nayantarareddy@example.net,3269731121,28,Working Professional,Full Stack Web Dev,LinkedIn,82024.74,63,True,False
+LEAD-00120,Hansh Sampath,bakshivedika@example.com,6565234138,21,Postgraduate,Data Science,Referral,85147.25,64,True,False
+LEAD-00121,Amira Dugar,gokulsrivastava@example.net,9940438983,18,Undergraduate,Data Science,Meta Ads,23957.98,61,True,False
+LEAD-00122,Aayush Karnik,darshitthakkar@example.net,6403761379,23,Postgraduate,Full Stack Web Dev,Education Fair,48240.39,60,True,False
+LEAD-00123,Devansh Luthra,khushichokshi@example.org,+918055269658,23,High School,Data Science,Meta Ads,22320.71,87,True,False
+LEAD-00124,Dishani Deo,urvi29@example.org,2710910430,27,High School,UI/UX Design,LinkedIn,27689.99,34,False,False
+LEAD-00125,Stuvan Wadhwa,hunar28@example.com,+916848666188,25,High School,Data Science,Meta Ads,42139.43,54,False,False
+LEAD-00126,Nirvaan Goyal,faiyazsahota@example.org,2414183285,23,Undergraduate,Full Stack Web Dev,Meta Ads,20563.17,78,True,False
+LEAD-00127,Indranil Kanda,abramgola@example.org,09146303161,28,Undergraduate,Full Stack Web Dev,Meta Ads,54626.25,80,False,True
+LEAD-00128,Manjari Swamy,advik24@example.org,09904210202,17,Undergraduate,Full Stack Web Dev,Google Search,61020.44,27,True,False
+LEAD-00129,Nitya Taneja,seherkade@example.net,05884252410,19,Postgraduate,Data Science,Google Search,57141.86,49,False,False
+LEAD-00130,Nitara Ben,sharmachirag@example.com,06481491778,18,High School,Data Science,LinkedIn,15339.15,82,False,True
+LEAD-00131,Prerak Bhardwaj,xsood@example.net,00792524191,20,Undergraduate,Cloud Computing,LinkedIn,32100.72,65,True,False
+LEAD-00132,Shanaya Malhotra,karadamini@example.org,+918000307562,17,High School,Data Science,LinkedIn,61647.71,59,False,False
+LEAD-00133,Purab Dhaliwal,sethvardaniya@example.net,+910863536541,25,High School,Digital Marketing,Google Search,13662.45,51,False,False
+LEAD-00134,Saanvi Garg,amira00@example.com,5180238061,21,Undergraduate,Full Stack Web Dev,Meta Ads,42935.06,47,False,False
+LEAD-00135,Piya Ravel,rkala@example.org,04451870534,17,Working Professional,Full Stack Web Dev,Google Search,48902.65,61,False,False
+LEAD-00136,Dishani Konda,csawhney@example.org,4937597383,18,Undergraduate,Full Stack Web Dev,Referral,66202.92,50,True,False
+LEAD-00137,Baiju Batra,dyalmahika@example.org,+910603850506,23,High School,UI/UX Design,Organic Website,29319.66,54,True,True
+LEAD-00138,Raghav Bains,bhatnagarraghav@example.net,4138367024,25,Undergraduate,Cloud Computing,Google Search,55972.08,57,False,False
+LEAD-00139,Shamik Solanki,vaibhav98@example.com,+910386571918,30,High School,Full Stack Web Dev,LinkedIn,45591.24,41,True,False
+LEAD-00140,Navya Deep,mkrishnan@example.com,+916199062344,34,Postgraduate,Full Stack Web Dev,Google Search,121285.96,66,True,True
+LEAD-00141,Seher Kant,sundaramrati@example.org,06557431329,24,Undergraduate,Data Science,Google Search,46196.2,100,True,True
+LEAD-00142,Jhanvi Agrawal,adahkara@example.org,+912127756185,18,High School,Full Stack Web Dev,Google Search,43342.18,19,True,False
+LEAD-00143,Dhanuk Wagle,dgara@example.com,+917474112490,17,High School,UI/UX Design,Google Search,22497.66,61,True,False
+LEAD-00144,Inaaya  Badami,gsethi@example.com,+915213568044,23,High School,Data Science,LinkedIn,58985.96,40,True,False
+LEAD-00145,Keya Majumdar,qdugar@example.com,+910678831712,19,Working Professional,Full Stack Web Dev,Education Fair,54292.23,67,True,False
+LEAD-00146,Adah Bhatt,indrans71@example.org,+910032365199,20,Undergraduate,Cyber Security,Google Search,37425.11,56,True,False
+LEAD-00147,Ryan Gopal,batraadah@example.org,01013721510,20,Postgraduate,Data Science,Meta Ads,62581.85,70,False,True
+LEAD-00148,Taimur Cheema,zoya28@example.org,00296670662,21,Undergraduate,Full Stack Web Dev,Referral,26486.08,79,True,True
+LEAD-00149,Nitya Behl,oorja16@example.com,03244720999,26,Undergraduate,UI/UX Design,Education Fair,47428.39,59,True,False
+LEAD-00150,Vanya Mammen,uvig@example.org,+914768701462,23,High School,Data Science,LinkedIn,53502.33,78,True,False
+LEAD-00151,Miraya Shere,kismat45@example.org,03838065787,21,Working Professional,Data Science,Google Search,86560.13,8,False,False
+LEAD-00152,Miraan Venkatesh,indranssaha@example.com,09856420593,18,High School,Data Science,LinkedIn,19727.82,87,True,False
+LEAD-00153,Yasmin Tak,emirgill@example.net,+914078593213,17,Undergraduate,Cyber Security,Meta Ads,40818.59,63,True,False
+LEAD-00154,Zain Arora,farhan49@example.org,3480396522,20,Undergraduate,Data Science,Education Fair,65406.23,77,True,True
+LEAD-00155,Sara Ganesan,juppal@example.net,+919559059929,22,Undergraduate,Data Science,Meta Ads,23822.81,31,True,False
+LEAD-00156,Zaina Sami,ramanathannirvi@example.net,+917842701039,29,Working Professional,Data Science,LinkedIn,48961.24,38,True,False
+LEAD-00157,Priyansh Buch,aniruddh24@example.net,+910870593252,23,High School,Data Science,Google Search,51347.88,58,False,False
+LEAD-00158,Vaibhav Viswanathan,shayak50@example.org,00029218515,26,Undergraduate,Digital Marketing,Meta Ads,53584.44,55,True,False
+LEAD-00159,Anaya Choudhry,jivikasaha@example.com,6915452267,20,Undergraduate,Data Science,Organic Website,53372.43,61,True,False
+LEAD-00160,Amira Gill,bobalseher@example.net,5289539264,17,Undergraduate,Digital Marketing,LinkedIn,97225.39,77,False,False
+LEAD-00161,Yashvi Viswanathan,bathsiya@example.net,4220969029,18,High School,Digital Marketing,Meta Ads,45523.07,20,True,False
+LEAD-00162,Mamooty Arora,uthkarshkadakia@example.com,09391725135,19,High School,Cloud Computing,Education Fair,48320.36,74,False,False
+LEAD-00163,Yakshit Gala,indranil54@example.net,02157043315,31,High School,Data Science,Organic Website,105807.99,55,True,False
+LEAD-00164,Darshit Som,urvi99@example.org,01006762676,19,High School,Cloud Computing,Meta Ads,33867.98,51,True,False
+LEAD-00165,Stuvan Rege,brahmbhattindranil@example.net,08617932710,25,Undergraduate,Digital Marketing,Meta Ads,36138.0,26,False,False
+LEAD-00166,Parinaaz Upadhyay,sandaldhanush@example.com,00541152621,18,Undergraduate,Data Science,Meta Ads,53086.82,65,True,False
+LEAD-00167,Aniruddh Bhardwaj,bsahota@example.com,1599706296,26,Undergraduate,UI/UX Design,LinkedIn,51876.67,7,True,False
+LEAD-00168,Jayesh Mannan,rjohal@example.org,+910153368844,24,Undergraduate,Cloud Computing,Meta Ads,39072.78,68,False,False
+LEAD-00169,Armaan Bhagat,geraadah@example.org,03106987205,21,Undergraduate,Full Stack Web Dev,Google Search,32396.48,25,True,False
+LEAD-00170,Shray Sethi,parinaaz97@example.net,+916149731032,22,High School,Cyber Security,Education Fair,91345.45,56,True,False
+LEAD-00171,Adira Raman,azad36@example.net,4171467741,19,Undergraduate,Full Stack Web Dev,Education Fair,53433.04,53,True,False
+LEAD-00172,Veer Yogi,aggarwallagan@example.com,8625652704,24,High School,Digital Marketing,Organic Website,27396.85,78,True,True
+LEAD-00173,Onkar Bains,tiyabiswas@example.com,07434902115,20,High School,Cyber Security,Education Fair,54359.89,51,True,False
+LEAD-00174,Aarav Lad,shaan10@example.com,6938068687,17,Undergraduate,Full Stack Web Dev,Referral,44425.13,41,True,False
+LEAD-00175,Tejas Kale,ichahal@example.com,3741608989,17,Undergraduate,Cloud Computing,Referral,41182.93,45,False,True
+LEAD-00176,Nitya Gandhi,daminimammen@example.net,9217223320,23,High School,Full Stack Web Dev,Referral,45525.45,80,True,False
+LEAD-00177,Nitara Vala,devansh60@example.com,01632945116,28,Undergraduate,UI/UX Design,Meta Ads,32086.17,66,True,False
+LEAD-00178,Saira Yogi,karpedhanuk@example.com,6854870998,23,Undergraduate,Digital Marketing,Meta Ads,49861.36,47,False,False
+LEAD-00179,Dishani Dubey,zmangat@example.net,01622999119,22,Undergraduate,Data Science,Google Search,97962.87,50,True,False
+LEAD-00180,Shaan Jaggi,hdhillon@example.com,+914856467997,23,Undergraduate,Full Stack Web Dev,LinkedIn,52346.17,24,False,False
+LEAD-00181,Ishita Bhatt,gabajayan@example.net,+912462996065,27,Undergraduate,Full Stack Web Dev,Google Search,39953.22,63,True,False
+LEAD-00182,Aaina Salvi,sthakur@example.com,3074505444,23,High School,Data Science,Google Search,29719.0,20,False,False
+LEAD-00183,Parinaaz Shere,kamdaremir@example.org,01324754691,20,Postgraduate,Data Science,LinkedIn,47539.29,70,True,False
+LEAD-00184,Mannat Mane,zraja@example.net,+917367850821,26,Undergraduate,Full Stack Web Dev,Meta Ads,42840.78,58,True,False
+LEAD-00185,Yuvaan Mahal,horasahil@example.net,08628902330,24,Undergraduate,Data Science,Google Search,39408.81,100,False,False
+LEAD-00186,Romil Dhar,madhup52@example.org,+910705345786,28,Undergraduate,Data Science,Organic Website,62063.14,33,True,True
+LEAD-00187,Adah Srivastava,lankadiya@example.org,1035797279,23,Undergraduate,UI/UX Design,Organic Website,25415.03,53,True,False
+LEAD-00188,Anahita Kant,stuvan23@example.org,5524140602,17,Undergraduate,UI/UX Design,Google Search,67453.1,91,True,False
+LEAD-00189,Pari Chhabra,onkarchaudhary@example.org,3333468007,17,Undergraduate,UI/UX Design,Google Search,42955.91,79,True,True
+LEAD-00190,Yashvi Yohannan,tarasibal@example.net,+912903494466,29,Postgraduate,Full Stack Web Dev,Meta Ads,70469.91,41,True,False
+LEAD-00191,Nirvi Basak,chakrabartitrisha@example.net,07437489691,29,Working Professional,Cloud Computing,Referral,48205.34,59,True,False
+LEAD-00192,Drishya Saini,wkata@example.net,+918589944171,21,Undergraduate,Digital Marketing,Organic Website,79992.8,55,True,True
+LEAD-00193,Divij Tank,ksangha@example.net,04544432830,20,Undergraduate,Data Science,Google Search,78232.81,61,True,False
+LEAD-00194,Pari Dubey,mishti52@example.com,6520744666,28,Postgraduate,Data Science,Referral,89512.34,41,True,False
+LEAD-00195,Zara Chaudhary,keerahana@example.net,0993538758,18,High School,UI/UX Design,Google Search,18919.7,53,True,False
+LEAD-00196,Anay Bajaj,yashvi49@example.org,02824172482,18,Postgraduate,Data Science,Meta Ads,83447.97,23,True,False
+LEAD-00197,Anika Ramaswamy,dishani14@example.com,5135346554,25,Undergraduate,Digital Marketing,Education Fair,55100.31,58,True,False
+LEAD-00198,Amani Johal,dbahl@example.com,4717099917,20,High School,Cyber Security,Google Search,16549.66,64,True,False
+LEAD-00199,Saanvi Sarin,dhanuk19@example.net,+918168460223,22,High School,Data Science,Google Search,37690.57,50,True,False
+LEAD-00200,Bhamini Iyengar,lkashyap@example.net,06972521752,21,Postgraduate,Data Science,Meta Ads,73797.02,23,True,False
+LEAD-00201,Hunar Sagar,karzoya@example.net,00074329271,23,High School,Cyber Security,LinkedIn,47235.56,75,True,False
+LEAD-00202,Suhana Vasa,samarthramakrishnan@example.com,+919666676008,28,High School,Digital Marketing,Education Fair,42581.4,62,True,False
+LEAD-00203,Vanya Kala,bijukar@example.org,+915058300335,22,High School,Data Science,Education Fair,41898.52,40,True,False
+LEAD-00204,Jayesh Suri,riya18@example.net,02168942104,25,High School,Cloud Computing,Google Search,65381.79,49,True,False
+LEAD-00205,Badal Mallick,arnavdasgupta@example.net,07898562575,17,High School,Cloud Computing,Google Search,60290.18,25,True,False
+LEAD-00206,Gatik Kari,hkanda@example.net,+912603323098,22,Undergraduate,Digital Marketing,Referral,13823.08,34,False,False
+LEAD-00207,Zaina Kata,tejasgrewal@example.com,+911506489090,19,High School,Digital Marketing,Google Search,31020.97,44,True,True
+LEAD-00208,Tanya Walla,xjayaraman@example.com,1001676184,17,Postgraduate,Full Stack Web Dev,Organic Website,59063.12,80,True,False
+LEAD-00209,Manjari Tandon,subramanianmohanlal@example.net,02304618499,18,Postgraduate,Data Science,LinkedIn,33352.26,42,True,False
+LEAD-00210,Ira Kapoor,chirag51@example.net,2618914117,21,Undergraduate,Digital Marketing,Google Search,46244.01,68,True,False
+LEAD-00211,Shanaya Venkataraman,qdhar@example.net,+919348356420,26,High School,Full Stack Web Dev,Organic Website,61935.84,44,True,False
+LEAD-00212,Alisha Dayal,shamikbaria@example.net,7375300119,17,Undergraduate,UI/UX Design,Google Search,30378.96,60,True,False
+LEAD-00213,Navya Devi,stuvandubey@example.net,7218114374,22,High School,Cloud Computing,Meta Ads,42927.87,52,True,False
+LEAD-00214,Mishti Dar,mbhattacharyya@example.net,07012045561,20,Undergraduate,Data Science,LinkedIn,33502.11,72,True,True
+LEAD-00215,Advika Barad,dubeyjhanvi@example.com,+910022557941,21,Working Professional,Digital Marketing,Meta Ads,59239.23,44,False,False
+LEAD-00216,Miraan Deshpande,gokul81@example.net,05216674676,26,Working Professional,Data Science,LinkedIn,131392.86,24,False,False
+LEAD-00217,Samar Warrior,xkumar@example.org,2120216979,24,Postgraduate,Cloud Computing,LinkedIn,51663.94,27,True,False
+LEAD-00218,Hiran Borra,sahil23@example.com,7296590277,27,High School,Full Stack Web Dev,Education Fair,44969.42,44,True,False
+LEAD-00219,Veer Saran,ochar@example.org,+916701450899,21,Undergraduate,Digital Marketing,Education Fair,23770.31,30,False,False
+LEAD-00220,Renee Chhabra,dhanukdivan@example.org,+915889163756,19,Undergraduate,Digital Marketing,Meta Ads,93539.7,63,True,False
+LEAD-00221,Zeeshan Jani,sahotashayak@example.net,+918900287721,21,Undergraduate,Full Stack Web Dev,Google Search,62684.01,46,False,False
+LEAD-00222,Hrishita Kaul,kimayaguha@example.org,05354083866,23,Undergraduate,UI/UX Design,Referral,44170.35,100,True,True
+LEAD-00223,Biju Chauhan,jivinthakur@example.net,+911779717751,23,High School,UI/UX Design,Education Fair,47721.72,20,False,False
+LEAD-00224,Vidur Zachariah,sairakanda@example.org,00166088019,18,High School,Digital Marketing,Meta Ads,18499.73,59,False,False
+LEAD-00225,Tarini Mani,rgopal@example.net,4883755037,22,Undergraduate,UI/UX Design,Meta Ads,71640.82,32,True,True
+LEAD-00226,Anvi Aggarwal,ahana-ramaswamy@example.com,08997571130,23,High School,Cyber Security,Meta Ads,35148.23,45,True,False
+LEAD-00227,Rohan Shetty,idada@example.org,05488510272,32,High School,Full Stack Web Dev,Google Search,34879.68,58,True,False
+LEAD-00228,Aaina Luthra,zoya73@example.com,6149331637,30,Postgraduate,Digital Marketing,LinkedIn,46277.6,8,True,False
+LEAD-00229,Aradhya Choudhary,xkashyap@example.com,+915160917798,19,Working Professional,Data Science,Meta Ads,61375.02,60,True,False
+LEAD-00230,Adira Kibe,hkrishnamurthy@example.com,+917080869782,21,Undergraduate,UI/UX Design,Referral,59629.42,93,False,True
+LEAD-00231,Vidur Ganguly,krishsuresh@example.net,9221699586,17,Postgraduate,Digital Marketing,Organic Website,69302.85,46,True,False
+LEAD-00232,Samaira Butala,ojasbal@example.net,09346547226,20,Working Professional,Full Stack Web Dev,Organic Website,95310.89,60,True,False
+LEAD-00233,Gokul Rastogi,xvohra@example.net,8485833394,23,High School,Data Science,Meta Ads,37404.89,75,False,False
+LEAD-00234,Vihaan Rajagopalan,sawhneyela@example.org,5228851587,27,Undergraduate,Cloud Computing,Meta Ads,58827.01,52,True,False
+LEAD-00235,Dharmajan Rout,dharmajan24@example.com,9684608106,19,Undergraduate,Full Stack Web Dev,Referral,37789.71,43,True,False
+LEAD-00236,Himmat Verma,adirabath@example.org,+910034244204,19,High School,UI/UX Design,Organic Website,85780.31,9,False,False
+LEAD-00237,Jivin Bakshi,wwagle@example.org,+918057198386,17,Postgraduate,Data Science,Meta Ads,32611.7,68,True,False
+LEAD-00238,Vaibhav Gade,zbala@example.net,+918406665800,21,Undergraduate,Cyber Security,Organic Website,77041.0,53,True,False
+LEAD-00239,Amani Gade,miraan61@example.com,4397359893,18,Undergraduate,Data Science,Google Search,76089.04,35,True,False
+LEAD-00240,Tara Wable,aniruddhdutta@example.org,3472122816,20,High School,Data Science,Organic Website,23556.03,58,False,False
+LEAD-00241,Ranbir Shetty,vritika22@example.org,+916484229405,18,High School,Cloud Computing,Google Search,89238.51,43,True,False
+LEAD-00242,Ojas Tiwari,anaya27@example.com,02025909479,22,Working Professional,Cyber Security,Google Search,107845.3,44,True,False
+LEAD-00243,Anaya Andra,zachariahdhanush@example.org,5158328182,17,High School,Data Science,Meta Ads,53240.25,67,True,False
+LEAD-00244,Stuvan Choudhury,madhav28@example.net,08861533555,17,High School,Full Stack Web Dev,Google Search,33991.56,28,True,False
+LEAD-00245,Vanya Sachdev,xbhakta@example.com,03987801573,31,High School,UI/UX Design,Google Search,32859.15,76,False,False
+LEAD-00246,Tanya Aurora,romilbhat@example.org,9930561648,17,Undergraduate,Cloud Computing,Google Search,42811.2,27,True,False
+LEAD-00247,Krish Tripathi,aainareddy@example.net,4085887704,18,Undergraduate,Full Stack Web Dev,Meta Ads,55740.33,42,False,False
+LEAD-00248,Misha Bose,hbalay@example.com,3581128801,29,Undergraduate,Digital Marketing,Referral,78173.84,93,True,False
+LEAD-00249,Gokul Khalsa,ravaldrishya@example.net,+913613861207,34,High School,UI/UX Design,Google Search,42995.31,78,True,True
+LEAD-00250,Jivika Chopra,saanvibora@example.com,5011024819,17,High School,UI/UX Design,LinkedIn,24832.71,57,False,False
+LEAD-00251,Rati Dave,nacharya@example.com,+914667665061,21,Postgraduate,UI/UX Design,Organic Website,81606.66,36,True,False
+LEAD-00252,Ivan Raman,kairajoshi@example.org,0919015814,23,Undergraduate,Digital Marketing,Google Search,69140.34,44,True,True
+LEAD-00253,Vanya Tank,lalataran@example.org,4914766072,29,Undergraduate,Data Science,Google Search,60145.61,56,False,False
+LEAD-00254,Sahil Bhagat,hayeranaya@example.org,3268424508,18,Undergraduate,Cyber Security,Organic Website,60813.38,56,True,True
+LEAD-00255,Sahil Mani,qgrover@example.net,2100996881,21,Postgraduate,Cloud Computing,Organic Website,54072.75,53,True,False
+LEAD-00256,Vivaan Sehgal,gokhalevedika@example.org,03536822239,25,High School,UI/UX Design,Meta Ads,28552.99,54,False,False
+LEAD-00257,Dhanuk Rajagopalan,nakul19@example.net,03129087814,24,Undergraduate,Data Science,Organic Website,36029.89,51,True,False
+LEAD-00258,Ehsaan Sarin,himmat05@example.net,1413975523,20,Undergraduate,Data Science,Google Search,23161.41,26,True,False
+LEAD-00259,Piya Rama,nayantara27@example.net,+914913577594,21,High School,UI/UX Design,Meta Ads,40607.73,45,True,False
+LEAD-00260,Yashvi Mandal,lraval@example.org,9299556205,17,Postgraduate,Data Science,Referral,58614.02,73,True,True
+LEAD-00261,Shray Lata,sehgalurvi@example.com,+913645257775,21,Undergraduate,Cyber Security,Google Search,37299.58,28,True,False
+LEAD-00262,Nitara Goyal,dinkrish@example.org,07812914283,21,Postgraduate,Full Stack Web Dev,Referral,19220.76,51,True,False
+LEAD-00263,Dishani Sabharwal,arnavdugar@example.com,01108099693,23,Postgraduate,UI/UX Design,Meta Ads,37334.47,39,True,False
+LEAD-00264,Abram Vala,itandon@example.com,+918488725639,20,Undergraduate,Cloud Computing,Referral,73674.81,57,True,False
+LEAD-00265,Ayesha Bera,armaan34@example.com,4278816580,24,Working Professional,Full Stack Web Dev,Meta Ads,59807.85,47,True,False
+LEAD-00266,Taran Ravi,vermaneysa@example.com,3928272299,26,Undergraduate,Full Stack Web Dev,Meta Ads,52712.91,85,True,False
+LEAD-00267,Rhea Bose,gatik56@example.com,2750373145,23,Postgraduate,Digital Marketing,Google Search,34909.54,65,True,False
+LEAD-00268,Jayesh Sha,ywason@example.com,+910385677005,23,High School,Digital Marketing,Google Search,65916.85,29,True,False
+LEAD-00269,Mannat Swamy,charvisaraf@example.com,+918449892665,22,Undergraduate,Full Stack Web Dev,Referral,42799.06,68,True,False
+LEAD-00270,Anahita Kamdar,yasmin84@example.org,1846386557,22,Undergraduate,Digital Marketing,Google Search,53037.71,40,True,False
+LEAD-00271,Samarth Varkey,bbaral@example.net,09082723184,19,High School,Cyber Security,Google Search,90815.89,43,False,False
+LEAD-00272,Dhruv Dewan,inaaya-din@example.com,+912225913651,23,Undergraduate,Full Stack Web Dev,Google Search,81411.14,61,True,False
+LEAD-00273,Nirvaan Sheth,baralshaan@example.net,07739260302,22,Working Professional,Data Science,Google Search,64174.05,45,True,False
+LEAD-00274,Jiya Ramaswamy,ryan79@example.net,9228092024,30,Undergraduate,Full Stack Web Dev,Organic Website,39706.28,73,False,False
+LEAD-00275,Shayak Atwal,schacko@example.com,+918699041379,28,High School,Full Stack Web Dev,Meta Ads,32462.33,40,True,False
+LEAD-00276,Shaan Chand,alia05@example.net,07236929298,24,High School,Data Science,Education Fair,48337.26,43,True,False
+LEAD-00277,Lakshit Goel,odevan@example.org,02579913662,19,High School,Data Science,Google Search,34681.45,42,True,False
+LEAD-00278,Shlok Dey,sampathnavya@example.com,+910388629127,18,High School,UI/UX Design,LinkedIn,32450.29,44,True,False
+LEAD-00279,Ivana Ahluwalia,drishya20@example.org,9088117298,27,Working Professional,Full Stack Web Dev,Meta Ads,135294.69,77,True,False
+LEAD-00280,Dharmajan Dara,ibadal@example.org,+916865086376,23,Undergraduate,Cyber Security,Meta Ads,42403.53,68,True,False
+LEAD-00281,Ayesha Mall,vanyaroy@example.com,09916247314,24,High School,Data Science,Organic Website,86441.54,89,True,False
+LEAD-00282,Prisha Khanna,veer90@example.net,8643009818,17,Undergraduate,Data Science,Education Fair,50535.7,100,False,True
+LEAD-00283,Alia Sule,parinaazkar@example.com,+916356512694,26,High School,UI/UX Design,Organic Website,72300.95,34,False,False
+LEAD-00284,Divij Din,ahana-19@example.org,08695946368,24,High School,Cloud Computing,Google Search,42580.59,56,True,False
+LEAD-00285,Yuvaan Saraf,vivaan54@example.org,7258874495,18,Undergraduate,Full Stack Web Dev,Google Search,66155.13,31,True,False
+LEAD-00286,Ryan Saini,aryasara@example.org,6213721386,20,Undergraduate,Data Science,LinkedIn,35628.69,39,True,False
+LEAD-00287,Anika Malhotra,ylad@example.net,08902601279,23,Working Professional,Data Science,Google Search,51640.74,42,False,False
+LEAD-00288,Aarna Sharma,deepurvi@example.com,01143519066,22,Undergraduate,Digital Marketing,Referral,55074.57,34,True,False
+LEAD-00289,Sumer Sarna,nchhabra@example.com,8490277038,21,Undergraduate,Full Stack Web Dev,LinkedIn,68802.27,34,True,False
+LEAD-00290,Purab Dua,hchaudhry@example.org,03098839205,22,Postgraduate,Full Stack Web Dev,LinkedIn,59366.16,52,True,False
+LEAD-00291,Mehul Bhasin,karajayant@example.net,+910214656693,21,Working Professional,Data Science,Organic Website,43912.51,31,True,False
+LEAD-00292,Saksham Bhasin,zbassi@example.net,0118489554,23,Undergraduate,Full Stack Web Dev,Referral,26824.27,72,True,True
+LEAD-00293,Kartik Chokshi,nitya51@example.net,+919376904268,28,Working Professional,Cyber Security,Google Search,40130.74,37,True,False
+LEAD-00294,Raghav Sengupta,rohan22@example.com,+918184518489,17,Postgraduate,UI/UX Design,Google Search,29736.8,100,True,True
+LEAD-00295,Divyansh Thaman,gatikchaudhry@example.org,07697357790,21,Postgraduate,Full Stack Web Dev,LinkedIn,63178.18,46,False,False
+LEAD-00296,Ritvik Comar,vritikakoshy@example.org,01416335658,23,High School,Data Science,Meta Ads,56524.26,56,True,False
+LEAD-00297,Jayesh Dora,ishita95@example.com,0434165182,23,Undergraduate,Full Stack Web Dev,Google Search,45665.58,29,True,False
+LEAD-00298,Rhea Loke,manjariwagle@example.org,05539423733,21,Undergraduate,Full Stack Web Dev,Meta Ads,19395.1,89,True,False
+LEAD-00299,Raghav Bajaj,dubeyvivaan@example.net,3433339521,17,Undergraduate,UI/UX Design,Referral,41880.53,77,True,True
+LEAD-00300,Ishita Dhingra,alall@example.com,+911790807595,23,Undergraduate,Cloud Computing,Organic Website,44923.07,61,True,False
