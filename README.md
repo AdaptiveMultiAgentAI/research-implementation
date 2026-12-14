@@ -52,10 +52,45 @@ This research presents a two-agent AI framework for synthetic tabular data gener
 - Scikit-learn
 - llama-cpp-python
 
-## Reproducibility
+## Repository Structure
 
-This repository is being prepared to include source code, configuration files, dependency specifications, experimental datasets, analysis notebooks, and representative simulation outputs.
+- [Agent 1 – Synthetic Data Generation](Agent1_gemini/)
+- [Agent 2 – Consumer Persona Simulation](Persona%20simulation/)
 
+## Installation and Usage
+
+Each agent contains its own README.md, SETUP.md,
+requirements.txt, and environment configuration template.
+
+1. Clone this repository.
+2. Navigate to the respective agent folder.
+3. Install dependencies using:
+   pip install -r requirements.txt
+4. Copy .env.example to .env.
+5. Configure your own Gemini API key.
+6. Follow the respective SETUP.md instructions.
+
+## Reproducibility and Supplementary Materials
+
+The repository includes:
+
+- Python implementation of both agents
+- Statistical sampling and relationship modeling code
+- Persona configurations and prompt templates
+- Dependency specifications
+- Synthetic datasets
+- Analysis notebooks
+- Representative experimental outputs
+- Technical reports
+
+The original X Education dataset is not redistributed
+in this repository. It can be obtained from its
+original source:
+
+https://github.com/sahidul-shaikh/lead-scoring-for-education-company
+
+LLM-generated outputs may vary across repeated
+executions due to model stochasticity and API updates.
 ## Limitations
 
 Simulated consumer responses and conversion rates are model-generated estimates and should not be interpreted as validated predictions of actual consumer purchasing behaviour.
