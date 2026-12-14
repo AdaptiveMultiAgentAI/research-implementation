@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent 3 — Consumer Persona Simulation</title>
+  <style>
+    /* ── Reset & Base ─────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg:        #0f1117;
+      --surface:   #1a1d27;
+      --card:      #20242f;
+      --border:    #2e3347;
+      --accent:    #4f8ef7;
+      --accent2:   #6c63ff;
+      --green:     #34d399;
+      --red:       #f87171;
+      --yellow:    #fbbf24;
+      --text:      #e2e8f0;
+      --muted:     #94a3b8;
+      --radius:    12px;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    /* ── Header ────────────────────────────────────────────────── */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 32px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .logo-badge {
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      border-radius: 10px;
+      width: 40px; height: 40px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px; font-weight: 700; color: #fff; flex-shrink: 0;
+    }
+    .header-text h1 { font-size: 1.15rem; font-weight: 700; color: var(--text); }
+    .header-text p  { font-size: 0.75rem; color: var(--muted); margin-top: 2px; }
+    .badge {
+      margin-left: auto;
+      background: rgba(79,142,247,.15);
+      border: 1px solid rgba(79,142,247,.3);
+      color: var(--accent);
+      font-size: 0.7rem; font-weight: 600;
+      padding: 4px 10px; border-radius: 20px;
+      letter-spacing: .3px;
+    }
+
+    /* ── Layout ────────────────────────────────────────────────── */
+    main { max-width: 1100px; margin: 0 auto; padding: 32px 24px 60px; }
+
+    /* ── Input Section ─────────────────────────────────────────── */
+    .section-label {
+      font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 1.2px; color: var(--muted); margin-bottom: 10px;
+    }
+    .asset-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .asset-box h2 { font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
+    .asset-box p  { font-size: 0.82rem; color: var(--muted); margin-bottom: 16px; }
+    textarea {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      font-size: 0.9rem;
+      line-height: 1.6;
+      padding: 14px 16px;
+      resize: vertical;
+      min-height: 110px;
+      outline: none;
+      transition: border-color .2s;
+    }
+    textarea:focus { border-color: var(--accent); }
+    textarea::placeholder { color: var(--muted); }
+
+    /* ── Persona Grid ──────────────────────────────────────────── */
+    .persona-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .persona-card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      cursor: pointer;
+      transition: border-color .2s, background .2s;
+      position: relative;
+      user-select: none;
+    }
+    .persona-card.selected {
+      border-color: var(--accent);
+      background: rgba(79,142,247,.08);
+    }
+    .persona-card input[type="checkbox"] { display: none; }
+    .persona-avatar {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; margin-bottom: 10px;
+    }
+    .persona-name   { font-size: 0.85rem; font-weight: 700; }
+    .persona-arch   { font-size: 0.72rem; color: var(--muted); margin-top: 2px; line-height: 1.3; }
+    .persona-meta   {
+      display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px;
+    }
+    .mini-badge {
+      font-size: 0.65rem; padding: 2px 7px; border-radius: 20px;
+      background: var(--bg); border: 1px solid var(--border); color: var(--muted);
+    }
+    .check-icon {
+      position: absolute; top: 10px; right: 10px;
+      width: 20px; height: 20px; border-radius: 50%;
+      background: var(--accent); display: none;
+      align-items: center; justify-content: center;
+      font-size: 11px; color: #fff; font-weight: 700;
+    }
+    .persona-card.selected .check-icon { display: flex; }
+
+    /* ── Run Button ────────────────────────────────────────────── */
+    .run-btn {
+      width: 100%;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      border: none; border-radius: var(--radius);
+      color: #fff; font-size: 0.95rem; font-weight: 700;
+      padding: 14px 24px; cursor: pointer;
+      transition: opacity .2s, transform .1s;
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      letter-spacing: .3px;
+    }
+    .run-btn:hover { opacity: .9; }
+    .run-btn:active { transform: scale(.98); }
+    .run-btn:disabled { opacity: .5; cursor: not-allowed; }
+    .spinner {
+      width: 18px; height: 18px;
+      border: 2px solid rgba(255,255,255,.3);
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin .7s linear infinite;
+      display: none;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ── Results Section ────────────────────────────────────────── */
+    #results { margin-top: 36px; display: none; }
+    .results-header {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    .results-header h2 { font-size: 1.05rem; font-weight: 700; }
+    .elapsed-tag {
+      font-size: 0.72rem; color: var(--muted);
+      background: var(--card); border: 1px solid var(--border);
+      padding: 4px 10px; border-radius: 20px;
+    }
+
+    /* Summary Cards */
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+    }
+    .stat-label { font-size: 0.68rem; color: var(--muted); text-transform: uppercase; letter-spacing: .8px; }
+    .stat-val   { font-size: 1.5rem; font-weight: 800; margin: 6px 0 2px; }
+    .stat-sub   { font-size: 0.72rem; color: var(--muted); }
+    .val-green  { color: var(--green); }
+    .val-yellow { color: var(--yellow); }
+    .val-red    { color: var(--red); }
+    .val-blue   { color: var(--accent); }
+
+    /* Viability Banner */
+    .viability-banner {
+      border-radius: var(--radius);
+      padding: 14px 20px;
+      margin-bottom: 24px;
+      font-size: 0.88rem; font-weight: 600;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .viability-banner.high {
+      background: rgba(52,211,153,.1);
+      border: 1px solid rgba(52,211,153,.3);
+      color: var(--green);
+    }
+    .viability-banner.moderate {
+      background: rgba(251,191,36,.1);
+      border: 1px solid rgba(251,191,36,.3);
+      color: var(--yellow);
+    }
+    .viability-banner.risk {
+      background: rgba(248,113,113,.1);
+      border: 1px solid rgba(248,113,113,.3);
+      color: var(--red);
+    }
+
+    /* Persona Cards (results) */
+    .persona-result-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .result-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .result-card-header {
+      display: flex; align-items: center; gap: 12px; margin-bottom: 12px;
+    }
+    .persona-icon {
+      width: 42px; height: 42px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; flex-shrink: 0;
+    }
+    .rc-name  { font-size: 0.9rem; font-weight: 700; }
+    .rc-arch  { font-size: 0.72rem; color: var(--muted); margin-top: 1px; }
+    .gut-pill {
+      margin-left: auto;
+      font-size: 0.7rem; font-weight: 700;
+      padding: 4px 10px; border-radius: 20px;
+    }
+    .gut-Skeptical  { background: rgba(248,113,113,.15); color: var(--red); border: 1px solid rgba(248,113,113,.3); }
+    .gut-Excited    { background: rgba(52,211,153,.15);  color: var(--green); border: 1px solid rgba(52,211,153,.3); }
+    .gut-Confused   { background: rgba(251,191,36,.15);  color: var(--yellow); border: 1px solid rgba(251,191,36,.3); }
+    .gut-Delighted  { background: rgba(52,211,153,.15);  color: var(--green); border: 1px solid rgba(52,211,153,.3); }
+    .gut-Indifferent{ background: rgba(148,163,184,.15); color: var(--muted); border: 1px solid rgba(148,163,184,.3); }
+    .gut-Offended   { background: rgba(248,113,113,.15); color: var(--red); border: 1px solid rgba(248,113,113,.3); }
+
+    .monologue {
+      background: var(--bg);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 6px 6px 0;
+      padding: 10px 14px;
+      font-size: 0.8rem; font-style: italic; color: var(--muted);
+      line-height: 1.55; margin-bottom: 12px;
+    }
+    .score-row {
+      display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px;
+    }
+    .score-pill {
+      font-size: 0.7rem; padding: 4px 10px; border-radius: 20px;
+      background: var(--bg); border: 1px solid var(--border);
+    }
+    .list-section { margin-top: 10px; }
+    .list-section h4 {
+      font-size: 0.7rem; text-transform: uppercase; letter-spacing: .8px;
+      color: var(--muted); margin-bottom: 6px;
+    }
+    .list-item {
+      font-size: 0.78rem; padding: 4px 0;
+      display: flex; gap: 8px; color: var(--text); line-height: 1.4;
+    }
+    .list-item::before { content: "·"; color: var(--accent); flex-shrink: 0; }
+
+    /* Consensus Section */
+    .consensus-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+    .consensus-box h3 { font-size: 0.88rem; font-weight: 700; margin-bottom: 10px; }
+    .consensus-box p  { font-size: 0.82rem; color: var(--muted); line-height: 1.6; }
+
+    /* Rewrites */
+    .rewrites-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .rewrite-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+    .rewrite-for   { font-size: 0.68rem; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); margin-bottom: 8px; }
+    .rewrite-hl    { font-size: 0.9rem; font-weight: 700; color: var(--accent); margin-bottom: 8px; line-height: 1.4; }
+    .rewrite-prop  { font-size: 0.8rem; color: var(--text); line-height: 1.55; margin-bottom: 8px; }
+    .rewrite-why   { font-size: 0.75rem; color: var(--muted); line-height: 1.5; font-style: italic; }
+
+    /* Recommendations */
+    .rec-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .rec-list li {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-size: 0.82rem; line-height: 1.5;
+      display: flex; gap: 12px; align-items: flex-start;
+    }
+    .rec-num {
+      background: var(--accent);
+      color: #fff; font-size: 0.7rem; font-weight: 800;
+      width: 22px; height: 22px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; margin-top: 1px;
+    }
+
+    /* Error toast */
+    .error-box {
+      background: rgba(248,113,113,.1);
+      border: 1px solid rgba(248,113,113,.35);
+      border-radius: var(--radius); padding: 14px 18px;
+      color: var(--red); font-size: 0.85rem; margin-bottom: 20px;
+      display: none;
+    }
+
+    /* Divider */
+    .divider { border: none; border-top: 1px solid var(--border); margin: 28px 0; }
+
+    /* Footer */
+    footer {
+      text-align: center; padding: 24px;
+      font-size: 0.72rem; color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      main { padding: 20px 14px 48px; }
+      header { padding: 14px 16px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ── HEADER ──────────────────────────────────────────────────────── -->
+<header>
+  <div class="logo-badge">A3</div>
+  <div class="header-text">
+    <h1>Consumer Persona Simulation Agent</h1>
+    <p>Multi-Agent AI System for Marketing Analysis · Priyadarshini College of Engineering, Nagpur</p>
+  </div>
+  <div class="badge">Agent 3</div>
+</header>
+
+<!-- ── MAIN ────────────────────────────────────────────────────────── -->
+<main>
+
+  <!-- Marketing Asset Input -->
+  <div class="asset-box">
+    <div class="section-label">Step 1 — Marketing Asset</div>
+    <h2>Paste your ad copy, tagline, or product pitch</h2>
+    <p>Paste any promotional material — ad copy, product taglines, email pitches, or value propositions. The agent will evaluate how each selected consumer demographic reacts to it.</p>
+    <textarea id="assetInput" placeholder='e.g. "AI Smart Lunchbox: Keeps your meal warm all day with app temperature control for only ₹4,999!"'></textarea>
+  </div>
+
+  <!-- Persona Selector -->
+  <div class="section-label">Step 2 — Select Target Consumer Personas</div>
+  <div class="persona-grid" id="personaGrid">
+    <!-- Filled dynamically by JS -->
+    <div style="color:var(--muted); font-size:0.8rem; padding:12px;">Loading personas...</div>
+  </div>
+
+  <!-- Error Display -->
+  <div class="error-box" id="errorBox"></div>
+
+  <!-- Run Button -->
+  <button class="run-btn" id="runBtn" onclick="runSimulation()">
+    <div class="spinner" id="spinner"></div>
+    <span id="btnText">▶ Run Persona Simulation</span>
+  </button>
+
+  <!-- ── RESULTS ──────────────────────────────────────────────────── -->
+  <div id="results">
+    <hr class="divider">
+    <div class="results-header">
+      <h2>Simulation Results</h2>
+      <div class="elapsed-tag" id="elapsedTag"></div>
+    </div>
+
+    <!-- Campaign Viability Banner -->
+    <div class="viability-banner" id="viabilityBanner"></div>
+
+    <!-- Summary Stat Cards -->
+    <div class="stats-row" id="statsRow"></div>
+
+    <!-- Per-Persona Result Cards -->
+    <div class="section-label">Persona Reactions & Inner Monologues</div>
+    <div class="persona-result-grid" id="personaResultGrid"></div>
+
+    <!-- Consensus -->
+    <div class="section-label">Cross-Persona Consensus</div>
+    <div class="consensus-box" id="consensusBox"></div>
+
+    <!-- Tailored Ad Copy Rewrites -->
+    <div class="section-label" style="margin-top:20px">Tailored Ad Copy Optimization</div>
+    <div class="rewrites-grid" id="rewritesGrid"></div>
+
+    <!-- Strategic Recommendations -->
+    <div class="section-label" style="margin-top:20px">Strategic Campaign Recommendations</div>
+    <ul class="rec-list" id="recList"></ul>
+  </div>
+
+</main>
+
+<footer>
+  Agent 3 — Consumer Persona Simulation &nbsp;·&nbsp;
+  Multi-Agent AI System &nbsp;·&nbsp;
+  Priyadarshini College of Engineering, Nagpur · 2025–2026
+</footer>
+
+<!-- ── JAVASCRIPT ───────────────────────────────────────────────────── -->
+<script>
+const EMOJI_MAP = {
+  gen_z_student: "🎓",
+  working_mother_tier2: "👩‍👧",
+  tech_executive: "💼",
+  small_business_owner: "🏪",
+  creative_marketer: "🎨",
+};
+
+const INCOME_COLOR = {
+  "Very Low": "#f87171",
+  "Low": "#fbbf24",
+  "Moderate": "#94a3b8",
+  "Moderate-High (cash flow focused)": "#94a3b8",
+  "High": "#34d399",
+};
+
+let selectedPersonas = new Set();
+
+// ── Load personas from backend ─────────────────────────────────────────
+async function loadPersonas() {
+  try {
+    const res = await fetch("/api/personas");
+    const data = await res.json();
+    renderPersonaGrid(data.personas);
+    // Select first 3 by default
+    data.personas.slice(0, 3).forEach(p => {
+      selectedPersonas.add(p.key);
+    });
+    refreshSelected();
+  } catch (e) {
+    document.getElementById("personaGrid").innerHTML =
+      `<div style="color:var(--red);font-size:.8rem">Could not load personas. Make sure the Flask server is running.</div>`;
+  }
+}
+
+function renderPersonaGrid(personas) {
+  const grid = document.getElementById("personaGrid");
+  grid.innerHTML = personas.map(p => {
+    const emoji = EMOJI_MAP[p.key] || "👤";
+    const ic = INCOME_COLOR[p.disposable_income] || "var(--muted)";
+    return `
+      <div class="persona-card" id="pc-${p.key}" onclick="togglePersona('${p.key}')">
+        <input type="checkbox" id="cb-${p.key}">
+        <div class="check-icon">✓</div>
+        <div class="persona-avatar">${emoji}</div>
+        <div class="persona-name">${p.name}</div>
+        <div class="persona-arch">${p.archetype}</div>
+        <div class="persona-meta">
+          <span class="mini-badge">Age ${p.age}</span>
+          <span class="mini-badge">${p.location.split("(")[0].trim()}</span>
+          <span class="mini-badge" style="color:${ic}">${p.disposable_income} Budget</span>
+        </div>
+      </div>`;
+  }).join("");
+}
+
+function togglePersona(key) {
+  if (selectedPersonas.has(key)) selectedPersonas.delete(key);
+  else selectedPersonas.add(key);
+  refreshSelected();
+}
+
+function refreshSelected() {
+  document.querySelectorAll(".persona-card").forEach(card => {
+    const key = card.id.replace("pc-", "");
+    card.classList.toggle("selected", selectedPersonas.has(key));
+  });
+}
+
+// ── Run Simulation ─────────────────────────────────────────────────────
+async function runSimulation() {
+  const asset = document.getElementById("assetInput").value.trim();
+  if (!asset) {
+    showError("Please enter a marketing asset (ad copy, tagline, or pitch) before running the simulation.");
+    return;
+  }
+  if (selectedPersonas.size === 0) {
+    showError("Please select at least one consumer persona.");
+    return;
+  }
+
+  hideError();
+  setLoading(true);
+  document.getElementById("results").style.display = "none";
+
+  try {
+    const res = await fetch("/api/simulate", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        asset: asset,
+        persona_keys: Array.from(selectedPersonas),
+      }),
+    });
+    const data = await res.json();
+
+    if (!res.ok || data.error) {
+      showError(data.error || "Simulation failed. Please try again.");
+      return;
+    }
+
+    renderResults(data);
+  } catch (e) {
+    showError("Network error: Could not reach the simulation server. Make sure app.py is running.");
+  } finally {
+    setLoading(false);
+  }
+}
+
+// ── Render Results ─────────────────────────────────────────────────────
+function renderResults(data) {
+  const { summary, persona_results, synthesis, elapsed_s, asset_analysis } = data;
+
+  document.getElementById("elapsedTag").textContent = `Completed in ${elapsed_s}s`;
+
+  // Viability banner
+  const viab = (synthesis.overall_campaign_viability || "").toLowerCase();
+  const vEl = document.getElementById("viabilityBanner");
+  let vClass = "risk", vIcon = "⚠️";
+  if (viab.includes("high") && !viab.includes("risk")) { vClass = "high"; vIcon = "✅"; }
+  else if (viab.includes("moderate")) { vClass = "moderate"; vIcon = "⚡"; }
+  vEl.className = `viability-banner ${vClass}`;
+  vEl.innerHTML = `${vIcon} <strong>Campaign Viability:</strong> ${synthesis.overall_campaign_viability || "Evaluated"}`;
+
+  // Summary stats
+  const avgRes = summary.avg_resonance_score;
+  const avgInt = summary.avg_purchase_intent_pct;
+  const resColor = avgRes >= 7 ? "val-green" : avgRes >= 4 ? "val-yellow" : "val-red";
+  const intColor = avgInt >= 60 ? "val-green" : avgInt >= 30 ? "val-yellow" : "val-red";
+
+  document.getElementById("statsRow").innerHTML = `
+    <div class="stat-card">
+      <div class="stat-label">Avg Resonance</div>
+      <div class="stat-val ${resColor}">${avgRes}<span style="font-size:.9rem;font-weight:400;color:var(--muted)"> /10</span></div>
+      <div class="stat-sub">Across ${summary.panel_size} personas</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Avg Purchase Intent</div>
+      <div class="stat-val ${intColor}">${avgInt}<span style="font-size:.9rem;font-weight:400;color:var(--muted)">%</span></div>
+      <div class="stat-sub">Avg across panel</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Avg Trust Score</div>
+      <div class="stat-val val-blue">${summary.avg_credibility_score}<span style="font-size:.9rem;font-weight:400;color:var(--muted)"> /10</span></div>
+      <div class="stat-sub">Credibility rating</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Most Receptive</div>
+      <div class="stat-val val-green" style="font-size:1rem;margin-top:4px">${summary.most_receptive_demographic || "—"}</div>
+      <div class="stat-sub">${summary.highest_intent_pct}% purchase intent</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Most Resistant</div>
+      <div class="stat-val val-red" style="font-size:1rem;margin-top:4px">${summary.most_resistant_demographic || "—"}</div>
+      <div class="stat-sub">${summary.lowest_intent_pct}% purchase intent</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Asset Type</div>
+      <div class="stat-val val-blue" style="font-size:0.85rem;margin-top:6px;line-height:1.3">${asset_analysis.asset_type || "Ad Copy"}</div>
+      <div class="stat-sub">Price: ${asset_analysis.price_point_identified || "N/A"}</div>
+    </div>
+  `;
+
+  // Persona result cards
+  document.getElementById("personaResultGrid").innerHTML = persona_results.map(r => {
+    const scores = r.quantitative_scores || {};
+    const gut = r.gut_reaction || "Neutral";
+    const gutClass = gut.replace(/\s+/g, "");
+    const frictionColor = {
+      "Low": "var(--green)", "Moderate": "var(--yellow)",
+      "High": "var(--red)", "Dealbreaker": "var(--red)"
+    }[scores.price_sensitivity_friction] || "var(--muted)";
+
+    const attractions = (r.attraction_points || []).slice(0, 2);
+    const frictions = (r.friction_points || []).slice(0, 2);
+    const questions = (r.unanswered_questions || []).slice(0, 1);
+
+    return `
+      <div class="result-card">
+        <div class="result-card-header">
+          <div class="persona-icon">${getEmoji(r.persona_name)}</div>
+          <div>
+            <div class="rc-name">${r.persona_name}</div>
+            <div class="rc-arch">${r.archetype}</div>
+          </div>
+          <span class="gut-pill gut-${gutClass}">${gut}</span>
+        </div>
+
+        <div class="monologue">"${r.inner_monologue || "No monologue captured."}"</div>
+
+        <div class="score-row">
+          <span class="score-pill">🎯 Resonance: <strong>${scores.resonance_score}/10</strong></span>
+          <span class="score-pill">🛒 Intent: <strong>${scores.purchase_intent_pct}%</strong></span>
+          <span class="score-pill" style="color:${frictionColor}">💸 Friction: <strong>${scores.price_sensitivity_friction}</strong></span>
+          <span class="score-pill">🔒 Trust: <strong>${scores.credibility_trust_score}/10</strong></span>
+        </div>
+
+        ${attractions.length ? `
+        <div class="list-section">
+          <h4>✅ Attracted By</h4>
+          ${attractions.map(a => `<div class="list-item">${a}</div>`).join("")}
+        </div>` : ""}
+
+        ${frictions.length ? `
+        <div class="list-section">
+          <h4>❌ Friction Points</h4>
+          ${frictions.map(f => `<div class="list-item">${f}</div>`).join("")}
+        </div>` : ""}
+
+        ${questions.length ? `
+        <div class="list-section">
+          <h4>❓ Unanswered Questions</h4>
+          ${questions.map(q => `<div class="list-item">${q}</div>`).join("")}
+        </div>` : ""}
+
+        ${r.what_would_make_you_buy ? `
+        <div class="list-section">
+          <h4>💡 What Would Convert Them</h4>
+          <div class="list-item">${r.what_would_make_you_buy}</div>
+        </div>` : ""}
+      </div>`;
+  }).join("");
+
+  // Consensus box
+  document.getElementById("consensusBox").innerHTML = `
+    <h3>📊 Cross-Audience Consensus</h3>
+    <p>${synthesis.cross_persona_consensus || "No consensus data."}</p>
+    ${synthesis.polarization_analysis ? `<br><h3 style="margin-top:10px">↔️ Polarization Analysis</h3><p>${synthesis.polarization_analysis}</p>` : ""}
+  `;
+
+  // Ad copy rewrites
+  document.getElementById("rewritesGrid").innerHTML = (synthesis.tailored_ad_copy_rewrites || []).map(r => `
+    <div class="rewrite-card">
+      <div class="rewrite-for">Optimized for: ${r.persona_name}</div>
+      <div class="rewrite-hl">"${r.tailored_headline}"</div>
+      <div class="rewrite-prop">${r.tailored_value_prop}</div>
+      <div class="rewrite-why">💡 ${r.rationale}</div>
+    </div>`).join("");
+
+  // Recommendations
+  document.getElementById("recList").innerHTML = (synthesis.strategic_recommendations || []).map((rec, i) => `
+    <li><div class="rec-num">${i + 1}</div><span>${rec}</span></li>`).join("");
+
+  // Show results
+  document.getElementById("results").style.display = "block";
+  document.getElementById("results").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+// ── Helpers ────────────────────────────────────────────────────────────
+function getEmoji(name) {
+  if (!name) return "👤";
+  if (name.toLowerCase().includes("rohan")) return "🎓";
+  if (name.toLowerCase().includes("sunita")) return "👩‍👧";
+  if (name.toLowerCase().includes("vikram")) return "💼";
+  if (name.toLowerCase().includes("anil")) return "🏪";
+  if (name.toLowerCase().includes("pooja")) return "🎨";
+  return "👤";
+}
+
+function setLoading(on) {
+  document.getElementById("runBtn").disabled = on;
+  document.getElementById("spinner").style.display = on ? "block" : "none";
+  document.getElementById("btnText").textContent = on
+    ? "Simulating... please wait"
+    : "▶ Run Persona Simulation";
+}
+
+function showError(msg) {
+  const el = document.getElementById("errorBox");
+  el.textContent = "⚠ " + msg;
+  el.style.display = "block";
+}
+function hideError() {
+  document.getElementById("errorBox").style.display = "none";
+}
+
+// ── Init ───────────────────────────────────────────────────────────────
+loadPersonas();
+
+// Keyboard shortcut: Ctrl+Enter to run
+document.getElementById("assetInput").addEventListener("keydown", e => {
+  if ((e.ctrlKey || e.metaKey) && e.key === "Enter") runSimulation();
+});
+</script>
+</body>
+</html>
